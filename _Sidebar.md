@@ -1,3 +1,4 @@
-* [A](https://github.com/contactually/demo-redux-capacitor/wiki/)
-* [B](https://github.com/contactually/demo-redux-capacitor/wiki/)
-* [C](https://github.com/contactually/demo-redux-capacitor/wiki/)
+* [Usage in Components](https://github.com/contactually/demo-redux-capacitor/wiki/)
+* * [HOC](https://github.com/contactually/demo-redux-capacitor/wiki/)
+* * [performAction](https://github.com/contactually/demo-redux-capacitor/wiki/)
+* * [updateFilters](https://github.com/contactually/demo-redux-capacitor/wiki/)
