@@ -22,4 +22,4 @@ In the above, `{type: 'contact'}` would reference a record type called `contact`
 By wrapping this component with the entities HOC, a prop called `collection` would be passed to `Component`.
 
 Component has a number of attributes on it containing data and information about the state of the collection:
-More on that here: [Container Props](https://github.com/contactually/demo-redux-capacitor/wiki/)
+More on that here: [Container Props](https://github.com/contactually/demo-redux-capacitor/wiki/Container-Props)
