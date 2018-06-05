@@ -2,7 +2,7 @@
 * [File Structure](https://github.com/contactually/demo-redux-capacitor/wiki/)
 * [Redux Store](https://github.com/contactually/demo-redux-capacitor/wiki/)
 * [Usage in Components](https://github.com/contactually/demo-redux-capacitor/wiki/)
-  * [HOC](https://github.com/contactually/demo-redux-capacitor/wiki/)
+  * [HOC](https://github.com/contactually/demo-redux-capacitor/wiki/Component-HOC)
   * [performAction](https://github.com/contactually/demo-redux-capacitor/wiki/)
   * [updateFilters](https://github.com/contactually/demo-redux-capacitor/wiki/)
 * [EntitiesConfig](https://github.com/contactually/demo-redux-capacitor/wiki/)
