@@ -7,6 +7,6 @@
   * [updateFilters](https://github.com/contactually/demo-redux-capacitor/wiki/)
 * [EntitiesConfig](https://github.com/contactually/demo-redux-capacitor/wiki/)
   * [Resource Config](https://github.com/contactually/demo-redux-capacitor/wiki/)
-  * [Records](https://github.com/contactually/demo-redux-capacitor/wiki/)
+  * [Records](https://github.com/contactually/demo-redux-capacitor/wiki/Resource-Config)
   * [Schemas](https://github.com/contactually/demo-redux-capacitor/wiki/)
   * [ApiClient](https://github.com/contactually/demo-redux-capacitor/wiki/)
