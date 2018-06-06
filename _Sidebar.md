@@ -1,6 +1,6 @@
 * [Installation](https://github.com/contactually/demo-redux-capacitor/wiki/Installation)
 * [File Structure](https://github.com/contactually/demo-redux-capacitor/wiki/File-Structure)
-* [Redux Store](https://github.com/contactually/demo-redux-capacitor/wiki/Redux-Setup)
+* [Redux Store](https://github.com/contactually/demo-redux-capacitor/wiki/Redux-Store)
 * [Usage in Components](https://github.com/contactually/demo-redux-capacitor/wiki/Usage-in-Components)
   * [HOC](https://github.com/contactually/demo-redux-capacitor/wiki/Component-HOC)
   * [performAction](https://github.com/contactually/demo-redux-capacitor/wiki/performAction)
