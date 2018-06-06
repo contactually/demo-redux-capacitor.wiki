@@ -1,8 +1,7 @@
-The EntitiesConfig is the point from which you will `import { entities } from '/path/to/config'`
+The EntitiesConfig is the point from which you will
+`import { entities } from '/path/to/config'`
 
 This is the configuration file that hooks into redux-capacitor
-# Configuration
-
 # Arguments
 `configuration` (object): An object with:
 1. `schemas`
