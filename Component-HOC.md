@@ -14,7 +14,7 @@ class Component extends React.Component {
   }
 }
 
-export entities({collection: {type: 'foo'}})(default)
+export default entities({collection: {type: 'foo'}})(Component)
 ```
 
 In the above, `{type: 'contact'}` would reference a record type called `contact` defined in `records.js`
