@@ -34,8 +34,6 @@ Now despite the api request for people returning `homeworld` as an id `collectio
 Modifying which attribute gets used as the ID on a record
 
 ```
-// /api/records.js
-
 schemas.people = new normalizr.schema.Entity('people', {}, { idAttribute: record => record.url })
 ```
 
