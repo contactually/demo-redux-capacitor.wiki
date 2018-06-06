@@ -12,11 +12,11 @@
 
 # responseStrategy
 The way in which a performAction's response will be applied to the store. There are 5 strategies that can be applied, ['append', 'prepend', 'ignore', 'replace', 'subtract'].
-'append' applies the response ids to the store after the existing ids in the store.
-'prepend' applies the response ids to the store before the existing ids in the store.
-'ignore' returns with an empty object, this also happens when there are no ids returned in the response.
-'replace' applies the response ids to the store without the formerly existing ids in the store. This is also the default responseStrategy if none is explictly set.
-'subtract' removes the response ids from the existing ids in the store.
+* 'append' applies the response ids to the store after the existing ids in the store.
+* 'prepend' applies the response ids to the store before the existing ids in the store.
+* 'ignore' returns with an empty object, this also happens when there are no ids returned in the response.
+* 'replace' applies the response ids to the store without the formerly existing ids in the store. This is also the default responseStrategy if none is explictly set.
+* 'subtract' removes the response ids from the existing ids in the store.
 
 # Example
 ```
