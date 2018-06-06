@@ -1,3 +1,4 @@
+# Basic Usage
 The most basic usage of redux-capacitor is to wrap a default export with an HOC
 
 ```js
@@ -23,3 +24,21 @@ By wrapping this component with the entities HOC, a prop called `collection` wou
 
 Component has a number of attributes on it containing data and information about the state of the collection:
 More on that here: [Container Props](https://github.com/contactually/demo-redux-capacitor/wiki/Container-Props)
+
+# Configuration
+
+* autoload (boolean): Defaults to `true`. If false, the resource is not fetched when the component mounts
+* getId (function): A function that takes props as an argument
+* defaultFilters (object): Any filters that we will initially fetch data with
+
+## getId example
+
+Using getId allows you to pass down an id that you can use to fetch the single item on component mount via `autoload: true`
+```
+export default entities({
+  people: {
+    type: 'people',
+    getId: props => props.personId
+  }
+})(Component)
+```
