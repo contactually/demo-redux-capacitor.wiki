@@ -5,7 +5,7 @@
   * [HOC](https://github.com/contactually/demo-redux-capacitor/wiki/Component-HOC)
   * [performAction](https://github.com/contactually/demo-redux-capacitor/wiki/)
   * [updateFilters](https://github.com/contactually/demo-redux-capacitor/wiki/)
-* [EntitiesConfig](https://github.com/contactually/demo-redux-capacitor/wiki/)
+* [EntitiesConfig](https://github.com/contactually/demo-redux-capacitor/wiki/EntitiesConfig)
   * [Resource Config](https://github.com/contactually/demo-redux-capacitor/wiki/Resource-Config)
   * [Records](https://github.com/contactually/demo-redux-capacitor/wiki/Records)
   * [Schemas](https://github.com/contactually/demo-redux-capacitor/wiki/Schemas)
